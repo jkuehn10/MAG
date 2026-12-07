@@ -134,6 +134,10 @@ After step 7, run `python_and_R/MAG_genome_counts_kallisto.py`, adapted from Qij
 
 To identify MAGs that are putative producers of propionate and butyrate, genes and their gene IDs required for and specific to pathways for their production were identified from the literature. Well-validated amino acid sequences were acquired from the NCBI database and used to assemble a reference sequences .fasta file, with at least 5 reference sequences per gene. With `python_and_R/hmm_012026.py`, adapted from Qijun's script, muscle was used to perform multiple sequence alignment and HMMER was used to build Hidden Markov Models (HMMs) from these reference sequences (at least 5 per gene) and search each gene for a match to each HMM. The output .csv file provides information on which MAGs contain the genes involved in each pathway of interest.
 
+### Data Analysis
+
+`python_and_R/SCFA_code_for_paper_figures_111026.Rmd` is example code for the figures in our published work, Fecal Short Chain Fatty Acids Vary by Sex and Amyloid Status https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.70877. Code for figures 2 and 3 is exploratory and not the exact code used to produce the figures in the paper. Code for figures 5-7 is from Qijun Zhang and was used to produce figures 5-7. 
+
 
 ## Contact
 **Qijun Zhang** (qijun0507@gmail.com)
